@@ -1,0 +1,85 @@
+---
+// src/layouts/Layout.astro
+interface Props {
+	title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en" class="bg-black text-white">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="description" content="Mayrala: The Digital Essence of Scent" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+		<title>{title}</title>
+
+		<!-- Typography: Modern Serif & Geometric Sans -->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+
+		<style is:global>
+			:root {
+				--font-sans: 'Inter', sans-serif;
+				--font-serif: 'Playfair Display', serif;
+			}
+			
+			html, body {
+				margin: 0;
+				padding: 0;
+				background-color: #000000;
+				color: #ffffff;
+				font-family: var(--font-sans);
+				-webkit-font-smoothing: antialiased;
+				-moz-osx-font-smoothing: grayscale;
+			}
+
+			h1, h2, h3, h4, h5, h6 {
+				font-family: var(--font-serif);
+			}
+
+			/* Utility defaults for 60FPS Mandate */
+			.will-change-transform {
+				will-change: transform;
+			}
+			.will-change-opacity {
+				will-change: opacity;
+			}
+
+			/* Hide scrollbar to maintain immersive cinematic feel */
+			::-webkit-scrollbar {
+				display: none;
+			}
+			* {
+				scrollbar-width: none;
+			}
+		</style>
+	</head>
+	<body>
+		<slot />
+
+		<!-- Global Lenis Initialization -->
+		<script>
+			import Lenis from 'lenis';
+
+			const lenis = new Lenis({
+				duration: 1.2,
+				easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+				orientation: 'vertical',
+				gestureOrientation: 'vertical',
+				smoothWheel: true,
+			});
+
+			function raf(time: number) {
+				lenis.raf(time);
+				requestAnimationFrame(raf);
+			}
+
+			requestAnimationFrame(raf);
+		</script>
+	</body>
+</html>

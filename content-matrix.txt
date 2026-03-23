@@ -1,0 +1,73 @@
+📄 Mayrala Perfumes - Content Matrix (SEO & Conversión)
+Meta Título (SEO): Mayrala Perfumes | Alta Perfumería y Lujo Accesible
+Meta Descripción (SEO): Descubre Mayrala. Fragancias de autor con ingredientes premium y fijación extrema. El lujo de la alta perfumería a un precio inteligente.
+
+1. Sección: Hero (El Gancho Visual)
+Aquí es donde va la animación de la botella con el destape y el spray.
+
+Etiqueta (Kicker): ALTA PERFUMERÍA
+
+H1 (Título Principal): La esencia del lujo, sin intermediarios.
+
+P (Subtexto): Fragancias de autor diseñadas con ingredientes de clase mundial para dejar una estela inconfundible. Descubre el lujo inteligente.
+
+CTA (Botón Principal): Descubrir Colección
+
+Micro-texto SEO (Opcional debajo del botón): Fijación de 24 hrs • Cruelty Free
+
+2. Sección: Bento Grid (Propuesta de Valor / Calidad-Precio)
+Textos cortos y contundentes para las tarjetas asimétricas del grid.
+
+Bento Card 1 (Foco en Duración - Tarjeta Grande)
+
+H3: Fijación Extrema.
+
+P: Formulaciones en grado Extrait de Parfum. Diseñadas con una alta concentración de aceites esenciales para acompañarte de día y de noche. Tu firma personal que no se desvanece.
+
+Bento Card 2 (Foco en Precio/Calidad - Tarjeta Mediana)
+
+H3: Lujo Inteligente.
+
+P: Seleccionamos materias primas premium en todo el mundo. Te entregamos la complejidad y elegancia de las marcas de diseñador, eliminando el sobreprecio tradicional.
+
+Bento Card 3 (Foco en Exclusividad - Tarjeta Pequeña)
+
+H3: Aromas de Autor.
+
+P: Lotes exclusivos. Creaciones olfativas únicas que te separan de la multitud.
+
+3. Sección: Scent Selector (Slider de Aromas / Crossfade)
+Descripciones para cuando el usuario cambia el fondo y el "aroma" en la interfaz interactiva.
+
+Aroma 1 (Amaderado / Oscuro)
+
+Nombre: Noche de Ámbar & Oud
+
+Perfil: Profundo, misterioso, magnético.
+
+Notas: Sándalo ahumado, vainilla oscura y un toque de especias cálidas.
+
+Aroma 2 (Floral / Elegante)
+
+Nombre: Rosa de Medianoche
+
+Perfil: Sofisticado, seductor, atemporal.
+
+Notas: Pétalos de rosa negra entrelazados con jazmín y almizcle blanco.
+
+Aroma 3 (Cítrico / Fresco)
+
+Nombre: Cítrico Botánico
+
+Perfil: Brillante, enérgico, limpio.
+
+Notas: Explosión de bergamota italiana, flor de azahar y maderas blancas.
+
+4. Sección: Footer / Sticky Liquid CTA (El Cierre)
+El botón con refracción de cristal que persigue al usuario o cierra la página.
+
+H2: ¿Listo para encontrar tu esencia?
+
+P: Únete a la revolución de la alta perfumería.
+
+Liquid CTA (Botón): Agendar Cita de Olfación (o "Adquirir Ahora")

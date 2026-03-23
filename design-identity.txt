@@ -1,0 +1,66 @@
+This document serves as the Visual Identity & Design System Protocol for the Mayrala luxury perfume demo. It is designed to be ingested by the Elite Frontend Quality Architect agent within Google Antigravity, complementing the skills.md architectural rules.
+
+Mayrala: Luxury Digital Identity & Design System Protocol
+1. Brand Essence & Vision
+Concept: "The Digital Essence of Scent" — an immersive, high-end experience where visual fluidity mimics the olfactory journey.
+
+Tone: Sophisticated, Mysterious, Premium, and Cutting-Edge.
+
+Objective: Achieve a 100% fotorrealistic, "Apple-level" interface with zero friction and perfect 60fps execution.
+
+2. Visual Identity (Look & Feel)
+2.1. Color Palette (The Dark Luxury Studio)
+Primary Background: Absolute Black (#000000) — provides the canvas for high-contrast lighting.
+
+Secondary Surface: Deep Charcoal (#0B0B0B) — for Bento Grid cards and depth layering.
+
+Accent (The Product): Amethyst Purple (#5D3FD3) — representing the perfume liquid and interactive highlights.
+
+Metallic Elements: Cool Silver (#E5E7EB) — for the bottle cap and sharp typography borders.
+
+2.2. Materials & Textures
+Glass: Must implement dynamic refraction. Standard CSS backdrop-blur is the fallback; WebGL displacement maps are the primary standard for the "Mayrala Bottle".
+
+Metals: Polished silver with sharp, mirror-like reflections.
+
+Lighting: Volumetric "God Rays" (Chiaroscuro effect) cutting through the dark background.
+
+2.3. Typography
+Headings (Luxury): High-contrast Serif (e.g., Playfair Display or Didot) with wide letter-spacing (tracking-widest).
+
+Body/UI (Precision): Geometric Sans-Serif (e.g., Inter or Geist) to ensure technical clarity.
+
+3. Motion & Interaction Design (The "Feel")
+3.1. The Momentum Principle
+Global Scroll: Driven by Lenis. Every scroll action must feel "weighted" and buttery smooth, avoiding abrupt stops.
+
+Parallax Sensitivity: Subtle Y-axis offsets (max 10-15%) to avoid motion sickness while maintaining depth.
+
+3.2. Liquid Interactive States
+Button Hover: Elements must utilize the liquid-distortion SVG filter found in LiquidNavbar.tsx.
+
+Transitions: Crossfade (opacity) for background scent changes, ensuring the bottle remains mathematically "anchored" in the center.
+
+4. Technical Execution Guidelines (Integration with Skills)
+Asset Management: All bottle animations must be handled as a WebP Frame Sequence (80 frames @ 10fps) rendered on a <canvas> to ensure zero Layout Thrashing.
+
+Component Modularity:
+
+Hero.astro: Holds the static layout and SEO metadata.
+
+BottleCanvas.tsx: The interactive React island for scroll-driven playback.
+
+BentoGrid.astro: Static Tailwind layout for scent benefits.
+
+The Rejection Matrix: The agent will Auto-Fail any request that compromises the 60fps mandate or uses non-optimized formats (e.g., GIF or uncompressed PNG).
+
+5. Summary of the "Mayrala" Stack
+Frontend Framework: Astro (Island Architecture).
+
+UI Library: React 18+ (Hydrated with client:visible).
+
+Styling: Tailwind CSS (Strictly utility-based, no @apply).
+
+Motion Engines: GSAP/ScrollTrigger (Sequence control) + Framer Motion (State transitions).
+
+Smooth Scroll: Lenis.

@@ -1,0 +1,107 @@
+---
+// src/components/Editorial/EditorialSection.astro
+import ParallaxAsset from '../common/ParallaxAsset';
+---
+
+<section class="relative w-full min-h-[120vh] bg-[#000000] text-white overflow-hidden py-32 flex flex-col items-center justify-center z-20">
+  
+  <!-- Massive Background/Foreground Title Overlap -->
+  <div class="relative w-full max-w-6xl mx-auto flex flex-col items-center justify-center min-h-[800px]">
+    
+    <!-- Title: Mayrala -->
+    <!-- Positioned absolutely at the top center to let the bottle cap overlap it -->
+    <h2 class="font-serif text-[15vw] md:text-[10rem] leading-none absolute top-0 lg:top-12 left-1/2 -translate-x-1/2 z-0 font-normal tracking-wide text-white/90">
+      Mayrala
+    </h2>
+
+    <!-- Center Product Image -->
+    <div class="relative z-10 w-full max-w-[300px] md:max-w-[450px] mx-auto mt-24 md:mt-32">
+      <img src="/MayralaSnake.png" alt="Mayrala Bottle with Snake" class="w-full h-auto drop-shadow-[0_20px_50px_rgba(93,63,211,0.3)] will-change-transform" />
+    </div>
+
+    <!-- Magazine Floating Text Elements -->
+    <!-- Absolute positioning matching the provided reference image -->
+    <div class="w-full h-full absolute inset-0 pointer-events-none z-20">
+      
+      <!-- Text 1 (Mid Left) -->
+      <div class="absolute top-[28%] pl-4 md:pl-0 md:left-[5%] max-w-[220px]">
+        <p class="font-serif text-xl md:text-2xl font-light leading-snug">Inspirado en<br/>fragancias de autor.</p>
+      </div>
+
+      <!-- Text 2 (Mid Right) -->
+      <div class="absolute top-[50%] right-[5%] max-w-[220px] text-right md:text-left">
+        <p class="font-serif text-xl md:text-2xl font-light leading-snug">Calidad y elegancia<br/>a precio asequible.</p>
+      </div>
+
+      <!-- Text 3 (Bottom Left) -->
+      <div class="absolute bottom-[35%] left-[10%] md:bottom-[40%] md:left-[15%] max-w-[200px]">
+        <p class="font-serif text-xl md:text-2xl font-light leading-snug">Presencia, porte.</p>
+      </div>
+
+      <!-- Text 4 (Bottom Center) -->
+      <div class="absolute bottom-[10%] left-1/2 -translate-x-1/2 md:bottom-[15%] lg:left-[45%] max-w-[260px] md:max-w-[300px]">
+        <p class="font-serif text-xl md:text-2xl font-light leading-snug">Diseñado para<br/>acompañarte día y<br/>noche.</p>
+      </div>
+
+    </div>
+
+    <!-- Parallax Floating Assets Container -->
+    <div class="absolute inset-0 z-30 pointer-events-none">
+      
+      <!-- Top Left Crystal -->
+      <ParallaxAsset 
+        client:visible
+        src="/amethyst-shard.png" 
+        alt="Amethyst Crystal"
+        speed={1.5}
+        className="absolute top-[5%] left-[10%] md:top-[8%] md:left-[15%] w-24 h-24 md:w-40 md:h-40 object-contain drop-shadow-2xl"
+      />
+      
+      <!-- Left Drop (under "fragancias de autor") -->
+      <ParallaxAsset 
+        client:visible
+        src="/chrome-droplet.png" 
+        alt="Mercury Drop"
+        speed={2}
+        className="absolute top-[40%] left-[8%] md:top-[38%] md:left-[12%] w-10 h-10 md:w-16 md:h-16 object-contain"
+      />
+
+      <!-- Right Drop (above "Calidad y elegancia") -->
+      <ParallaxAsset 
+        client:visible
+        src="/chrome-droplet.png" 
+        alt="Mercury Drop"
+        speed={0.8}
+        className="absolute top-[40%] right-[10%] md:top-[38%] md:right-[15%] w-12 h-12 md:w-20 md:h-20 object-contain"
+      />
+
+      <!-- Bottom Left Drop (under "Presencia, porte") -->
+      <ParallaxAsset 
+        client:visible
+        src="/chrome-droplet.png" 
+        alt="Mercury Drop"
+        speed={1.8}
+        className="absolute bottom-[20%] left-[10%] md:bottom-[25%] md:left-[18%] w-14 h-14 md:w-24 md:h-24 object-contain"
+      />
+
+      <!-- Right Mid/Bottom Drop (near the center right) -->
+      <ParallaxAsset 
+        client:visible
+        src="/chrome-droplet.png" 
+        alt="Mercury Drop"
+        speed={-1.5}
+        className="absolute bottom-[30%] right-[25%] md:bottom-[28%] md:right-[25%] w-10 h-10 md:w-16 md:h-16 object-contain"
+      />
+
+      <!-- Bottom Right Crystal -->
+      <ParallaxAsset 
+        client:visible
+        src="/amethyst-shard.png"
+        alt="Amethyst Crystal Bottom"
+        speed={-1.2}
+        className="absolute bottom-[5%] right-[5%] md:bottom-[10%] md:right-[15%] w-32 h-32 md:w-56 md:h-56 object-contain drop-shadow-2xl"
+      />
+    </div>
+
+  </div>
+</section>

@@ -1,0 +1,14 @@
+
+> mayrala-demo2@1.0.0 dev
+> astro dev
+
+[31m[1m11:55:36[22m [ERROR] [@astrojs/tailwind][39m An unhandled error occurred while running the [1m"astro:config:setup"[22m hook
+It looks like you're trying to use `tailwindcss` directly as a PostCSS plugin. The PostCSS plugin has moved to a separate package, so to continue using Tailwind CSS with PostCSS you'll need to install `@tailwindcss/postcss` and update your PostCSS configuration.
+  [1mLocation:[22m
+    [4mC:\Users\navan\OneDrive\Escritorio\Antigravity\MayralaDemo2\node_modules\tailwindcss\dist\chunk-F4544Y4M.mjs:38:1643[24m
+  [1mStack trace:[22m
+[2m    at fa (file:///C:/Users/navan/OneDrive/Escritorio/Antigravity/MayralaDemo2/node_modules/tailwindcss/dist/chunk-F4544Y4M.mjs:38:1643)
+    at async astro:config:setup (file:///C:/Users/navan/OneDrive/Escritorio/Antigravity/MayralaDemo2/node_modules/@astrojs/tailwind/dist/index.js:45:17)
+    at async runHookInternal (file:///C:/Users/navan/OneDrive/Escritorio/Antigravity/MayralaDemo2/node_modules/astro/dist/integrations/hooks.js:52:5)
+    at async createContainer (file:///C:/Users/navan/OneDrive/Escritorio/Antigravity/MayralaDemo2/node_modules/astro/dist/core/dev/container.js:21:14)
+    at async dev (file:///C:/Users/navan/OneDrive/Escritorio/Antigravity/MayralaDemo2/node_modules/astro/dist/core/dev/dev.js:27:19)[22m
